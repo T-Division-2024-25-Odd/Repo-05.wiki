@@ -3,7 +3,9 @@
 **Embodied energy of Acrylic sheet**
 
 Total volume of Acrylic sheet=74492.76+4810.9170+171599.24+146994.13+72570+855298.6+401338.46+90713.490
-                              =2.4710 m^3
+                              
+=2.4710 m^3
+
 Embodied energy=2.4710/120=0.020591 MJ
 
 **Embodied energy of Foam Sheet**
