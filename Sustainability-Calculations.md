@@ -1,9 +1,25 @@
-Embodied energy Calculation:
-embodied energy of nylon rod
+**Embodied energy Calculation:**
+
+**Embodied energy of Acrylic sheet**
+
+Total volume of Acrylic sheet=74492.76+4810.9170+171599.24+146994.13+72570+855298.6+401338.46+90713.490
+                              =2.4710 m^3
+Embodied energy=2.4710/120=0.020591 MJ
+
+**Embodied energy of Foam Sheet**
+
+Area= 125663.706mm^2
+
+Volume= 125663.706*10= 1256637.06 mm^3=1.2566 m^3
+
+Embodied energy=1.2566/80= 0.0157075 MJ
+
+**Embodied energy of nylon rod**
 
 Area=2*pi *r*h+ pi *r^2
 
 Where h=70mm=0.07m
+
       r=7mm=0.007m
 
 =2(3.14)(0.007)(0.07)+3.14(0.007)^2
@@ -36,13 +52,9 @@ Mass=v/d
 
 Embodied energy 
 
-E=M/125
+E=V/150= 0.00879/150=5.86*10^-5
 
-=0.628/125
-
-=0.0050MJ
-
-Embodied energy of nuts and bolts:
+**Embodied energy of nuts and bolts:**
 
 d=4mm=0.004m
 
@@ -71,7 +83,6 @@ E=M/30
 =2.843*10^-12
 
 =2.84 MJ
-
 
 for
 
@@ -106,6 +117,8 @@ E=M/30
 =1.6*10^-10/30
 
 =5.333*10^-12 MJ
+
+Total Embodied Energy = 0.020591+0.0157075+5.86*10^-5+2.84*10^-12+5.333*10^-12 MJ = 0.03635710 
 
 
 
