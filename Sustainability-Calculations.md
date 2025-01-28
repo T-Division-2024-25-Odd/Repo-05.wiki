@@ -123,7 +123,10 @@ E=M/30
 Total Embodied Energy = 0.020591+0.0157075+5.86*10^-5+2.84*10^-12+5.333*10^-12 MJ = 0.03635710 MJ
 |Consumables | Area(m^2)  | Volume(m^3) | Unit embodied energy (MJ/m^3) | Total embodied energy(MJ)|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Acrylic sheet| 0.254764 | 0.00247 | 117 | 2.964|
+| Acrylic sheet| 0.254764 | 0.00247 | 117 | 0.02533 |
+| Foam sheet | 0.12566 | 0.001256 | 180 | 0.000942 |
+| nylon rod | 0.00738528 | 0.0000430808 | 0.00000028433328 |
+| nut and bolts | - | 4.254*10^-5 | 240 | 0.012816 | 
 
 
 Acrylic sheet
